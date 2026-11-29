@@ -422,6 +422,12 @@ Owner (tsshetauda@gmail.com) sent a new 3-page printed menu; the live menu had t
 - [x] **Shikhar Ice = Rs 30** (owner correction; I had misread the notebook as 80, it was 25 before).
       Surya Luxury 35 / Surya Light 40 unchanged. Veg Khaja Set lives on as the `Veg` option of
       the merged `Khaja Set`, now **Rs 300** (owner, was 280); the old standalone row is hidden.
+- [x] **Team-chat corrections (WhatsApp, Nov 2026):** Egg Wai Wai w/ Chicken Sausage double 220, w/ Buff
+      Sausage double 240; switched off Veg Momo, Aalu Pakoda and Ruslan (owner); Old Monk now has the six
+      peg sizes (30 160 / 60 300 / 90 430 / 180 790 / Half 1,560 / Full 3,000). The chat's Chicken Khanna,
+      Bhutan sadeko and Mix wai wai (veg) cancels were already done. **Open:** the chat continues past the
+      screenshot, and "Current veg / non veg boiled gare raw hale hunxa" (a Boiled/Raw choice?) is parked
+      until the owner explains.
 - [ ] **Recipe gap from that:** Current (Boiled) (1 recipe), Egg Current (Mix Veg) (2) and Egg Current w/
       Buff Sausage (3) held the recipes; their replacements (`Current (Veg/Non-Veg)`, `Boiled Egg Current +
       Mix Veg`, `… with Buff Sausage`) have none, so those dishes no longer deduct stock until recipes are
