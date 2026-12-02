@@ -428,6 +428,10 @@ Owner (tsshetauda@gmail.com) sent a new 3-page printed menu; the live menu had t
       Bhutan sadeko and Mix wai wai (veg) cancels were already done. **Open:** the chat continues past the
       screenshot, and "Current veg / non veg boiled gare raw hale hunxa" (a Boiled/Raw choice?) is parked
       until the owner explains.
+- [x] **Momo repriced (Dec 2026 notebook page, via MCP).** Buff Momo: Steam 130 / Jhol 140 / Fry 150 /
+      Sadeko 160 / Chilly 200 / Choila 170. Chicken Momo: Steam 140 / Jhol 150 / Fry 160 / Sadeko 170 /
+      Chilly 200 / Choila 180. Egg rows on the same page matched current Single prices (Double column was
+      cut off in the photo, not touched). Veg Momo stays off.
 - [ ] **Recipe gap from that:** Current (Boiled) (1 recipe), Egg Current (Mix Veg) (2) and Egg Current w/
       Buff Sausage (3) held the recipes; their replacements (`Current (Veg/Non-Veg)`, `Boiled Egg Current +
       Mix Veg`, `… with Buff Sausage`) have none, so those dishes no longer deduct stock until recipes are
