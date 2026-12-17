@@ -9,6 +9,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Version
 ## [Unreleased]
 
 ### Fixed
+- **Purchasing "You owe" and supplier count cover only the current restaurant.** Someone with purchasing access in two restaurants saw both added together.
+  - Technical: migration `20261217100000_purchasing_summary_tenant_scope`; `purchasing_summary` joins `suppliers` on `_tenant`. `supplier_balances()` unchanged. Applied via MCP.
+
+### Added
+- **Mobile: Reports, Purchasing, store-room recipes and costing, Online orders, audit log, Cash drawer, Guest reviews and printer setup (mobile 3.1.0).** No web change. See `../extrahelper_flutter/CHANGELOG.md` [Unreleased].
+
+### Fixed
 - **A bill with nothing left to pay but money already on it can now be finished.** After every dish was voided on a part-paid bill (total NPR 0, NPR 100 paid), checkout showed a dead Confirm button and no Refund or Cancel, so the table stayed held. A **Nothing left to bill** card now offers **Keep as tip & close** (the money stays, becomes tip, the bill closes, the table frees) or **Refund** (after which **Cancel order** frees the table).
   - Technical: migration `20261029090000_close_covered_bill` adds `close_covered_bill(_bill_id)` (security definer; `payment.take`; `open|partial`, not cancelled, no pending payment, net held ≥ total; overage added to `tip_cents` then `recompute_bill`; status `paid`, orders `closed`, table freed; audit `bill_closed_covered`; refuses a credit-stamped bill with a total). Web: `components/checkout/covered-bill-card.tsx`, `closeCoveredBill` in `app/(app)/bill/actions.ts`, `heldCents` (payments − refunds) from `bill/[billId]/page.tsx`; `CancelOrderCard` now also shows on a `void` bill with nothing held.
 - **Tables left on credit no longer show "Bill unpaid".** Four legacy credit bills for The Sekuwa Station (Biwas, Samira, Sona ×2) were never stamped as credit, so the board kept two of their tables (A1, C3) held. They are stamped and the tables are Free again.
